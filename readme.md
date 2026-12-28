@@ -118,6 +118,17 @@ pip install pandas numpy matplotlib seaborn jupyter
 7. Run the notebook cells sequentially.
 8. The cleaned dataset will be generated as `netflix_cleaned.csv`.
 
+## Key Findings
+
+The analysis of 8,807 Netflix titles revealed the following insights:
+
+- **Content Distribution:** The dataset contains 6,131 Movies and 2,676 TV Shows, indicating that Movies form the larger share of the catalogue.
+- **Movie Duration:** The average movie duration is approximately 99.58 minutes.
+- **Genre Diversity:** The dataset contains 73 unique genre categories.
+- **Data Quality:** No duplicate rows remained after the cleaning process.
+- **Missing Values:** 10 records had missing date_added values, while 3 records had missing duration values. These were retained rather than filled with assumed information.
+
+The analysis demonstrates how data cleaning and exploratory analysis can help identify patterns and improve understanding of Netflix's content catalogue.
 ## Conclusion
 
 This project demonstrates practical data-cleaning and exploratory data analysis skills using Python. It highlights the importance of data quality and shows how raw data can be transformed into a structured dataset suitable for further analysis.
